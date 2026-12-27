@@ -1,0 +1,17 @@
+<launch>
+    <arg name="spawn_frequency" default="0.5"
+         description="Spawn frequency in Hz (overrides the YAML frequency)"/>
+
+    <node pkg="turtlesim" exec="turtlesim_node" name="turtlesim"/>
+
+    <node pkg="turtlesim_catch_them_all" exec="turtle_controller"
+          name="turtle_controller">
+        <param from="$(find-pkg-share turtle_catch_bringup)/config/turtle_catch.yaml"/>
+    </node>
+
+    <node pkg="turtlesim_catch_them_all" exec="turtle_spawner"
+          name="turtle_spawner">
+        <param from="$(find-pkg-share turtle_catch_bringup)/config/turtle_catch.yaml"/>
+        <param name="spawn_frequency" value="$(var spawn_frequency)"/>
+    </node>
+</launch>

@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>turtle_catch_bringup</name>
+  <version>0.0.0</version>
+  <description>Launch and parameter configuration for the autonomous turtle pursuit project.</description>
+  <maintainer email="yazdan@todo.todo">Yazdan Bayat</maintainer>
+  <license>LicenseRef-NotSelected</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>turtlesim</exec_depend>
+  <exec_depend>turtlesim_catch_them_all</exec_depend>
+  <exec_depend>turtle_catch_interfaces</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>launch_xml</exec_depend>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

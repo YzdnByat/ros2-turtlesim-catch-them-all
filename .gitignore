@@ -1,0 +1,32 @@
+# ROS / colcon generated directories
+build/
+install/
+log/
+devel/
+.catkin_tools/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and local caches
+.vscode/
+.idea/
+browse.vc.db*
+compile_commands.json
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+*.so.*
+
+# Operating system and local secrets
+.DS_Store
+Thumbs.db
+.env
+.env.*
