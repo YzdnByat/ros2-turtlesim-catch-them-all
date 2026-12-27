@@ -1,6 +1,9 @@
 # Autonomous Multi-Target Pursuit in ROS 2
 
 **ROS 2 Jazzy · Ubuntu 24.04 · Python 3.12 · Turtlesim**
+![ROS 2](https://img.shields.io/badge/ROS_2-Jazzy-22314E)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB)
 
 A simulation-based robotics project implementing autonomous target pursuit through pose feedback, proportional heading control and distributed ROS 2 communication. A master turtle pursues randomly spawned stationary targets, requests their removal upon arrival, and selects the next target dynamically.
 
